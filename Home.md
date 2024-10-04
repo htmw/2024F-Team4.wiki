@@ -161,7 +161,7 @@ An overview of how you are going to implement this project goes here
    [Watch Deliverable 0 Retrospective]() | [Download Deliverable 0 Retrospective]()
 
 # Team Working Agreement
-  [Team Working Agreement as PDF]() | [Download Team Working Agreement as Word Document]()
+  [Team Working Agreement as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Team%20Agreement%20for%20Capstone%20Project%20Sprint%200.pdf) | [Download Team Working Agreement as Word Document](https://github.com/htmw/2024F-Team4/blob/main/Docs/Team%20Agreement%20for%20Capstone%20Project%20Sprint%200.docx)
 
 ***
 #  Additional Project Artifacts
