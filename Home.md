@@ -158,7 +158,7 @@ An overview of how you are going to implement this project goes here
     
  [1a. View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Computer%20Science%20Capstone%20Project%20(1)%20(1).pdf)
  
-  [1b. Download Deliverable 0 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Team4/blob/main/Docs/Computer%20Science%20Capstone%20Project%20(1).pptx)
+  [1b. Download Deliverable 0 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Team4/blob/main/Docs/Computer%20Science%20Capstone%20Project%20_1.pptx).pptx)
 
 
 # Retrospective
