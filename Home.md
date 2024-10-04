@@ -43,7 +43,7 @@ Welcome to the Mission Possible capstone project.
   <tr>
     <td align="center" valign="center">
       <img src="https://github.com/VinodkumarAluru/test/blob/main/wiki_ima/Prudhvi%20raj%20project%20pic.JPG" width="350"><br />
-      <strong>Prudhvi Raj Kommaboina</strong><br />
+      <strong>Prudhvi Raj Kommanaboina</strong><br />
       <em>Senior Full Stack Developer</em><br />
       (<a href="mailto:mahi@pace.edu">Pk18354n@pace.edu</a>)
     </td>
@@ -65,7 +65,7 @@ Welcome to the Mission Possible capstone project.
       <li><strong>Mayank Singh:</strong> <a href="mailto:ms60536n@pace.edu">ms60536n@pace.edu</a></li>
       <li><strong>Vinod Kumar Aluru:</strong> <a href="mailto:VA78913N@pace.edu">VA78913N@pace.edu</a></li>
       <li><strong>Siva Sai Venkata Krishna Ganesh Vuppu:</strong> <a href="mailto:SV94270N@pace.edu">SV94270N@pace.edu</a></li>
-      <li><strong>Prudhvi Raj Kommaboina:</strong> <a href="mailto:mahi@pace.edu">Pk18354n@pace.edu</a></li>
+      <li><strong>Prudhvi Raj Kommanaboina:</strong> <a href="mailto:mahi@pace.edu">Pk18354n@pace.edu</a></li>
       <li><strong>Sree Vishnu Raju Dommaraju:</strong> <a href="mailto:sd45546n@pace.edu">sd45546n@pace.edu</a></li>
     </ul>
   </div>
