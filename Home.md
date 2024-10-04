@@ -19,18 +19,43 @@ Welcome to the Mission Possible capstone project.
 
 ## Team Members
 
-
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/VinodkumarAluru/test/blob/main/wiki_ima/Mayank_pic.jpg" width="350"><br /> Mayank Singh (<a href="mailto:student pace email id"> ms60536n@pace.edu </a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/VinodkumarAluru/test/blob/main/wiki_ima/vinod_pic.jpeg" width="350"><br /> Vinod Kumar Aluru (<a href="mailto:student pace email id"> VA78913N@pace.edu </a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/user-attachments/assets/e81c562a-950f-46d1-8e11-3b2de602b28e" width="350"><br /> Siva Sai Venkata Krishna Ganesh Vuppu(<a href="mailto:student pace email id">SV94270N@pace.edu</a>)</td>
+    <td align="center" valign="center">
+      <img src="https://github.com/VinodkumarAluru/test/blob/main/wiki_ima/Mayank_pic.jpg" width="350"><br />
+      <strong>Mayank Singh</strong><br />
+      <em>Project Manager and AI Engineer</em><br />
+      (<a href="mailto:ms60536n@pace.edu">ms60536n@pace.edu</a>)
+    </td>
+    <td align="center" valign="center">
+      <img src="https://github.com/VinodkumarAluru/test/blob/main/wiki_ima/vinod_pic.jpeg" width="350"><br />
+      <strong>Vinod Kumar Aluru</strong><br />
+      <em>Data Analyst and Product Developer</em><br />
+      (<a href="mailto:VA78913N@pace.edu">VA78913N@pace.edu</a>)
+    </td>
+    <td align="center" valign="center">
+      <img src="https://github.com/user-attachments/assets/e81c562a-950f-46d1-8e11-3b2de602b28e" width="350"><br />
+      <strong>Siva Sai Venkata Krishna Ganesh Vuppu</strong><br />
+      <em>Lead Data Scientist</em><br />
+      (<a href="mailto:SV94270N@pace.edu">SV94270N@pace.edu</a>)
+    </td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/VinodkumarAluru/test/blob/main/wiki_ima/Prudhvi%20raj%20project%20pic.JPG" width="350"><br /> Prudhvi Raj Kommaboina (<a href="mailto:student pace email id"> mahi@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/VinodkumarAluru/test/blob/main/wiki_ima/Vishnu_pic.jpeg" width="350"><br /> Sree Vishnu Raju Dommaraju (<a href="mailto:student pace email id"> sd45546n@pace.edu</a>)</td>
+    <td align="center" valign="center">
+      <img src="https://github.com/VinodkumarAluru/test/blob/main/wiki_ima/Prudhvi%20raj%20project%20pic.JPG" width="350"><br />
+      <strong>Prudhvi Raj Kommaboina</strong><br />
+      <em>Senior Full Stack Developer</em><br />
+      (<a href="mailto:mahi@pace.edu">mahi@pace.edu</a>)
+    </td>
+    <td align="center" valign="center">
+      <img src="https://github.com/VinodkumarAluru/test/blob/main/wiki_ima/Vishnu_pic.jpeg" width="350"><br />
+      <strong>Sree Vishnu Raju Dommaraju</strong><br />
+      <em>Software Developer</em><br />
+      (<a href="mailto:sd45546n@pace.edu">sd45546n@pace.edu</a>)
+    </td>
   </tr>
 </table>
+
 
 ***
 
