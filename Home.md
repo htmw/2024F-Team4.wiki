@@ -36,3 +36,100 @@ Welcome to the Mission Possible capstone project.
 
 # Project Design.
 An overview of how you are going to implement this project goes here
+
+# Languages and Tools
+
+## Programming Languages and Frameworks
+
+<table style="width:100%; text-align:center;">
+  <tr>
+    <td>
+      <img src="https://github.com/user-attachments/assets/f46b380d-0ed5-4e9f-bb47-7afebe547b26" width="96" alt="HTML5 Icon">
+      <p>HTML5</p>
+    </td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/30553590-7bf5-411b-ae1e-af4e210ca9ef" width="96" alt="CSS Icon">
+      <p>CSS</p>
+    </td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/d619411d-7e99-4693-a78b-8fc8e402e16e" width="96" alt="JavaScript Icon">
+      <p>JavaScript</p>
+    </td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/9a59a845-25fe-40c1-9771-c2481a20c749" width="96" alt="React Icon">
+      <p>React</p>
+    </td>
+  </tr>
+</table>
+
+## Tools
+
+<table style="width:100%; text-align:center;">
+  <tr>
+    <td>
+      <img src="https://github.com/user-attachments/assets/6c7fa6fb-41d1-49ff-9706-6a7cada02371" width="96" alt="GitHub Icon">
+      <p>GitHub</p>
+    </td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/f47f4da2-8e48-4cd1-9554-e1f7e61fe11d" width="96" alt="VS Code Icon">
+      <p>VS Code</p>
+    </td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/ed2523ef-4575-42e8-828a-c7745bd480bf" width="96" alt="Google meet Icon">
+      <p>Google meet</p>
+    </td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/952361c2-2b4a-4c69-8b62-429026d9587a" width="96" alt="Jira Icon">
+      <p>Jira</p>
+    </td>
+  </tr>
+</table>
+
+## DataBase
+
+<table style="width:100%; text-align:center;">
+  <tr>
+    <td>
+      <img src="https://github.com/user-attachments/assets/81c24d01-3b9d-4e6c-8122-d9544e23e201" width="96" alt="Mysql Icon">
+      <p>MYSQL</p>
+    </td>
+  </tr>
+</table>
+
+## Deployment
+
+<table style="width:100%; text-align:center;">
+  <tr>
+    <td>
+      <img src="https://github.com/user-attachments/assets/deb7a445-9e55-437f-b14e-538cc82efdb2" width="96" alt="Firebase Icon">
+      <p>Firebase</p>
+    </td>
+  </tr>
+</table>
+
+***
+# CS691 - Fall 2024 Deliverables
+# Presentations (Sprint Reviews)
+[Watch Deliverable 0 Presentation Video]() | [Download Deliverable 0 Presentation Video]()
+    
+ [1a. View Deliverable 0 Presentation Slides as PDF]()
+ 
+  [1b. Download Deliverable 0 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Team4/blob/main/Docs/Computer%20Science%20Capstone%20Project.pptx)
+
+
+# Retrospective
+   [Watch Deliverable 0 Retrospective]() | [Download Deliverable 0 Retrospective]()
+
+# Team Working Agreement
+  [Team Working Agreement as PDF]() | [Download Team Working Agreement as Word Document]()
+
+***
+#  Additional Project Artifacts
+
+# Product Personas
+
+[Persona 1](https://github.com/user-attachments/assets/71c0611b-b117-466d-a13d-782ff81bf8fb)
+
+[Persona 2](https://github.com/user-attachments/assets/7c96e435-b64f-4a40-9856-5313c7a1357b)
+
+[Persona 3](https://github.com/user-attachments/assets/9ec8c0e3-03d9-46c4-ab83-edcad9c30d7b)
