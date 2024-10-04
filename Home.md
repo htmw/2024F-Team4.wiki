@@ -56,6 +56,21 @@ Welcome to the Mission Possible capstone project.
   </tr>
 </table>
 
+## Contact Emails
+
+<details>
+  <summary>Team Mail IDs</summary>
+  <div style="margin-top: 10px;">
+    <ul>
+      <li><strong>Mayank Singh:</strong> <a href="mailto:ms60536n@pace.edu">ms60536n@pace.edu</a></li>
+      <li><strong>Vinod Kumar Aluru:</strong> <a href="mailto:VA78913N@pace.edu">VA78913N@pace.edu</a></li>
+      <li><strong>Siva Sai Venkata Krishna Ganesh Vuppu:</strong> <a href="mailto:SV94270N@pace.edu">SV94270N@pace.edu</a></li>
+      <li><strong>Prudhvi Raj Kommaboina:</strong> <a href="mailto:mahi@pace.edu">mahi@pace.edu</a></li>
+      <li><strong>Sree Vishnu Raju Dommaraju:</strong> <a href="mailto:sd45546n@pace.edu">sd45546n@pace.edu</a></li>
+    </ul>
+  </div>
+</details>
+
 
 ***
 
