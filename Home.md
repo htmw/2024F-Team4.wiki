@@ -123,7 +123,7 @@ An overview of how you are going to implement this project goes here
       <p>Google meet</p>
     </td>
     <td>
-      <img src="https://github.com/user-attachments/assets/952361c2-2b4a-4c69-8b62-429026d9587a" width="96" alt="Jira Icon">
+      <img src="https://github.com/user-attachments/assets/6a9211c8-7f17-405e-a4f1-977cd60f85af" width="96" alt="Jira Icon">
       <p>Jira</p>
     </td>
   </tr>
@@ -156,9 +156,9 @@ An overview of how you are going to implement this project goes here
 # Presentations (Sprint Reviews)
 [Watch Deliverable 0 Presentation Video]() | [Download Deliverable 0 Presentation Video]()
     
- [1a. View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Computer%20Science%20Capstone%20Project.pdf)
+ [1a. View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Computer%20Science%20Capstone%20Project%20(1)%20(1).pdf)
  
-  [1b. Download Deliverable 0 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Team4/blob/main/Docs/Computer%20Science%20Capstone%20Project.pptx)
+  [1b. Download Deliverable 0 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Team4/blob/main/Docs/Computer%20Science%20Capstone%20Project%20(1).pptx)
 
 
 # Retrospective
@@ -172,8 +172,8 @@ An overview of how you are going to implement this project goes here
 
 # Product Personas
 
-[Persona 1](https://github.com/user-attachments/assets/71c0611b-b117-466d-a13d-782ff81bf8fb)
+[Persona 1](https://github.com/user-attachments/assets/2ba2cca8-9718-4b1c-b953-df3c9764e74e)
 
-[Persona 2](https://github.com/user-attachments/assets/7c96e435-b64f-4a40-9856-5313c7a1357b)
+[Persona 2](https://github.com/user-attachments/assets/533efdc5-75b5-4a5c-8ef5-65942b1dc853)
 
-[Persona 3](https://github.com/user-attachments/assets/9ec8c0e3-03d9-46c4-ab83-edcad9c30d7b)
+[Persona 3](https://github.com/user-attachments/assets/e3fb10e4-4243-4f5d-a8a1-f951ddda6c27)
