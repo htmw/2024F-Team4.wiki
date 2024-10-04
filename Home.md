@@ -36,7 +36,7 @@ Welcome to the Mission Possible capstone project.
     <td align="center" valign="center">
       <img src="https://github.com/user-attachments/assets/e81c562a-950f-46d1-8e11-3b2de602b28e" width="350"><br />
       <strong>Siva Sai Venkata Krishna Ganesh Vuppu</strong><br />
-      <em>Lead Data Scientist</em><br />
+      <em> Data Scientist</em><br />
       (<a href="mailto:SV94270N@pace.edu">SV94270N@pace.edu</a>)
     </td>
   </tr>
