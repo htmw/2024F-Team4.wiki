@@ -112,7 +112,7 @@ An overview of how you are going to implement this project goes here
 # Presentations (Sprint Reviews)
 [Watch Deliverable 0 Presentation Video]() | [Download Deliverable 0 Presentation Video]()
     
- [1a. View Deliverable 0 Presentation Slides as PDF]()
+ [1a. View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Computer%20Science%20Capstone%20Project.pdf)
  
   [1b. Download Deliverable 0 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Team4/blob/main/Docs/Computer%20Science%20Capstone%20Project.pptx)
 
