@@ -83,20 +83,24 @@ An overview of how you are going to implement this project goes here
 
 <table style="width:100%; text-align:center;">
   <tr>
+   <td>
+      <img src="https://github.com/user-attachments/assets/c5a8728c-b19d-4759-8687-8e07f1ea5565" width="96" alt="Phython Icon">
+      <p>Phython</p>
+    </td>
     <td>
-      <img src="https://github.com/user-attachments/assets/f46b380d-0ed5-4e9f-bb47-7afebe547b26" width="96" alt="HTML5 Icon">
+      <img src="https://github.com/user-attachments/assets/7baab03d-7b65-434a-8c2d-764661ef0433" width="96" alt="HTML5 Icon">
       <p>HTML5</p>
     </td>
     <td>
-      <img src="https://github.com/user-attachments/assets/30553590-7bf5-411b-ae1e-af4e210ca9ef" width="96" alt="CSS Icon">
+      <img src="https://github.com/user-attachments/assets/51137a5d-5b4d-4774-8ed7-0fea10a1d99b" width="96" alt="CSS Icon">
       <p>CSS</p>
     </td>
     <td>
-      <img src="https://github.com/user-attachments/assets/d619411d-7e99-4693-a78b-8fc8e402e16e" width="96" alt="JavaScript Icon">
+      <img src="https://github.com/user-attachments/assets/bc48ff55-7596-4ae8-a99e-aa01545621aa" width="96" alt="JavaScript Icon">
       <p>JavaScript</p>
     </td>
     <td>
-      <img src="https://github.com/user-attachments/assets/9a59a845-25fe-40c1-9771-c2481a20c749" width="96" alt="React Icon">
+      <img src="https://github.com/user-attachments/assets/bdd475b1-e826-4ed6-bda6-6bb0605e51ea" width="96" alt="React Icon">
       <p>React</p>
     </td>
   </tr>
