@@ -162,7 +162,7 @@ An overview of how you are going to implement this project goes here
 
 
 # Retrospective
-   [Watch Deliverable 0 Retrospective]() | [Download Deliverable 0 Retrospective]()
+   [Watch Deliverable 0 Retrospective](https://youtu.be/V9uOJeQLhdY) | [Download Deliverable 0 Retrospective](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/video2452888752%20(1).mp4)
 
 # Team Working Agreement
   [Team Working Agreement as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Team%20Agreement%20for%20Capstone%20Project%20Sprint%200.pdf) | [Download Team Working Agreement as Word Document](https://github.com/htmw/2024F-Team4/blob/main/Docs/Team%20Agreement%20for%20Capstone%20Project%20Sprint%200.docx)
