@@ -172,8 +172,8 @@ An overview of how you are going to implement this project goes here
 
 # Product Personas
 
-[Persona 1](https://github.com/user-attachments/assets/2ba2cca8-9718-4b1c-b953-df3c9764e74e)
+[Persona 1](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Persona_1.jpeg)
 
-[Persona 2](https://github.com/user-attachments/assets/533efdc5-75b5-4a5c-8ef5-65942b1dc853)
+[Persona 2](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Persona_2.jpeg)
 
-[Persona 3](https://github.com/user-attachments/assets/e3fb10e4-4243-4f5d-a8a1-f951ddda6c27)
+[Persona 3](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Persona_3.jpeg)
