@@ -58,6 +58,8 @@ Welcome to the Mission Possible capstone project.
 
 ## Contact Emails
 
+click the button (Team Mail IDs) to view our team Mail ID's
+
 <details>
   <summary>Team Mail IDs</summary>
   <div style="margin-top: 10px;">
