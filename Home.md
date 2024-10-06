@@ -79,79 +79,48 @@ click the button (Team Mail IDs) to view our team Mail ID's
 # Project Design.
 An overview of how you are going to implement this project goes here
 
-# Languages and Tools
+---
+
+## **Languages and Tools**
+
+The technologies we used to build our system include a robust mix of modern languages and tools, ensuring performance, scalability, and ease of deployment.
 
 ## Programming Languages and Frameworks
 
-<table style="width:100%; text-align:center;">
-  <tr>
-   <td>
-      <img src="https://github.com/user-attachments/assets/c5a8728c-b19d-4759-8687-8e07f1ea5565" width="96" alt="Phython Icon">
-      <p>Phython</p>
-    </td>
-    <td>
-      <img src="https://github.com/user-attachments/assets/7baab03d-7b65-434a-8c2d-764661ef0433" width="96" alt="HTML5 Icon">
-      <p>HTML5</p>
-    </td>
-    <td>
-      <img src="https://github.com/user-attachments/assets/51137a5d-5b4d-4774-8ed7-0fea10a1d99b" width="96" alt="CSS Icon">
-      <p>CSS</p>
-    </td>
-    <td>
-      <img src="https://github.com/user-attachments/assets/bc48ff55-7596-4ae8-a99e-aa01545621aa" width="96" alt="JavaScript Icon">
-      <p>JavaScript</p>
-    </td>
-    <td>
-      <img src="https://github.com/user-attachments/assets/bdd475b1-e826-4ed6-bda6-6bb0605e51ea" width="96" alt="React Icon">
-      <p>React</p>
-    </td>
-  </tr>
-</table>
+| **Language / Framework** | **Description**                             | **Logo** |
+|--------------------------|---------------------------------------------|----------|
+| Python                   | General-purpose programming language.       | ![Python](https://github.com/user-attachments/assets/d0425776-b70e-44c7-a05b-292aa7f7e1b1) |
+| HTML5                    | Markup language for creating web pages.     | ![HTML5](https://github.com/user-attachments/assets/89370204-cbeb-49de-b543-97e1caf0ee5e) |
+| CSS                      | Style sheet language for designing web pages.| ![CSS](https://github.com/user-attachments/assets/946ff5ea-8d15-4307-934b-f50e51fb297c) |
+| JavaScript               | High-level programming language for web development. | ![JavaScript](https://github.com/user-attachments/assets/3c1fae8c-6b7d-443f-9a97-e2cab013a982) |
+| React                    | JavaScript framework for building user interfaces. | ![React](https://github.com/user-attachments/assets/58f7af26-3cfd-4b4d-97a9-def347325018) |
 
 ## Tools
 
-<table style="width:100%; text-align:center;">
-  <tr>
-    <td>
-      <img src="https://github.com/user-attachments/assets/6c7fa6fb-41d1-49ff-9706-6a7cada02371" width="96" alt="GitHub Icon">
-      <p>GitHub</p>
-    </td>
-    <td>
-      <img src="https://github.com/user-attachments/assets/f47f4da2-8e48-4cd1-9554-e1f7e61fe11d" width="96" alt="VS Code Icon">
-      <p>VS Code</p>
-    </td>
-    <td>
-      <img src="https://github.com/user-attachments/assets/ed2523ef-4575-42e8-828a-c7745bd480bf" width="96" alt="Google meet Icon">
-      <p>Google meet</p>
-    </td>
-    <td>
-      <img src="https://github.com/user-attachments/assets/6a9211c8-7f17-405e-a4f1-977cd60f85af" width="96" alt="Jira Icon">
-      <p>Jira</p>
-    </td>
-  </tr>
-</table>
+| **Tool**                 | **Description**                             | **Logo** |
+|--------------------------|---------------------------------------------|----------|
+| GitHub                   | Code hosting, version control, and collaboration. | ![GitHub](https://github.com/user-attachments/assets/6c7fa6fb-41d1-49ff-9706-6a7cada02371) |
+| VS Code                  | Code editor with extensions for various technologies. | ![VS Code](https://github.com/user-attachments/assets/f47f4da2-8e48-4cd1-9554-e1f7e61fe11d) |
+| Google Meet              | Team communication and meetings.            | ![Google Meet](https://github.com/user-attachments/assets/ed2523ef-4575-42e8-828a-c7745bd480bf) |
+| Jira                     | Project management, task tracking, and sprint planning. | ![Jira](https://github.com/user-attachments/assets/6a9211c8-7f17-405e-a4f1-977cd60f85af) |
 
-## DataBase
+---
 
-<table style="width:100%; text-align:center;">
-  <tr>
-    <td>
-      <img src="https://github.com/user-attachments/assets/81c24d01-3b9d-4e6c-8122-d9544e23e201" width="96" alt="Mysql Icon">
-      <p>MYSQL</p>
-    </td>
-  </tr>
-</table>
+### **Database**
 
-## Deployment
+| **Database** | **Description**                | **Logo** |
+|--------------|---------------------------------|----------|
+| **MySQL**    | Database management and storage | ![MySQL](https://github.com/user-attachments/assets/81c24d01-3b9d-4e6c-8122-d9544e23e201) |
 
-<table style="width:100%; text-align:center;">
-  <tr>
-    <td>
-      <img src="https://github.com/user-attachments/assets/deb7a445-9e55-437f-b14e-538cc82efdb2" width="96" alt="Firebase Icon">
-      <p>Firebase</p>
-    </td>
-  </tr>
-</table>
+---
+
+### **Deployment**
+
+| **Platform**  | **Description**                  | **Logo** |
+|---------------|----------------------------------|----------|
+| **Firebase**  | Deployment of the frontend and backend components | ![Firebase](https://github.com/user-attachments/assets/deb7a445-9e55-437f-b14e-538cc82efdb2) |
+
+---
 
 ***
 # CS691 - Fall 2024 Deliverables
