@@ -125,6 +125,7 @@ The technologies we used to build our system include a robust mix of modern lang
 ***
 # CS691 - Fall 2024 Deliverables
 # Presentations (Sprint Reviews)
+##  Sprint 0
 [Watch Deliverable 0 Presentation Video](https://youtu.be/V9uOJeQLhdY) | [Download Deliverable 0 Presentation Video](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/video2452888752%20(1).mp4)
     
  [1a. View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Computer%20Science%20Capstone%20Project%20_Team_Mission_Possible.pdf)
