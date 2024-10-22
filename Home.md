@@ -6,11 +6,13 @@ Welcome to the Mission Possible capstone project.
 
 # Project Description.
 
-* The Supermarket Theft Detection System is a cutting-edge solution that utilizes advanced computer vision and machine learning algorithms to monitor and 
- analyze customer behavior, identifying potential theft incidents in real-time. The system integrates with existing CCTV cameras for real-time video 
- monitoring, detects objects being removed from shelves, and uses facial recognition to identify repeat offenders. It sends real-time alerts to security 
- personnel via mobile app or email, enabling prompt response to potential theft incidents. Additionally, the system provides detailed analytics on theft 
- incidents, allowing supermarket managers to identify patterns and trends, and make data-driven decisions to improve security protocols.
+* Shoplifting poses a significant challenge for retail stores, leading to financial losses and increased prices for consumers. Traditional security 
+ measures are largely reactive, addressing theft only after it occurs. Our project aims to develop a Supermarket Theft Detection System that utilizes 
+ existing CCTV cameras and machine learning to monitor customer behavior in real-time. The system will analyze video footage for unusual movements and 
+ automatically alert security personnel to potential theft, enabling quick responses. This proactive approach not only reduces theft losses but also 
+ enhances the shopping experience by fostering a safer environment. Additionally, the system is scalable for multiple locations and integrates seamlessly 
+ with current security infrastructure. By providing valuable insights into theft patterns, our innovative solution aims to revolutionize supermarket 
+ security and improve overall safety for customers and staff.
 
 [View Project Description in PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Supermarket%20Security%20Project%20Description.pdf) | [Download Project Description in Docx](https://github.com/htmw/2024F-Team4/blob/main/Docs/Supermarket%20Security%20Project%20Description.docx)
 
@@ -153,8 +155,8 @@ The technologies we used to build our system include a robust mix of modern lang
 
 # Product Personas
 
-[Persona 1](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Persona_1.jpeg)
+[Persona 1](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Persona_1.png)
 
-[Persona 2](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Persona_2.jpeg)
+[Persona 2](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Persona_2.png)
 
-[Persona 3](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Persona_3.jpeg)
+[Persona 3](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Persona_3.png)
