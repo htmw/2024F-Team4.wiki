@@ -126,7 +126,9 @@ The technologies we used to build our system include a robust mix of modern lang
 
 ***
 # CS691 - Fall 2024 Deliverables
+
 # Presentations (Sprint Reviews)
+
 ##  Sprint 0
 [Watch Deliverable 0 Presentation Video](https://youtu.be/V9uOJeQLhdY) | [Download Deliverable 0 Presentation Video](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/video2452888752%20(1).mp4)
     
@@ -142,7 +144,13 @@ The technologies we used to build our system include a robust mix of modern lang
   [1b. Download Deliverable 1 Presentation Slides as PowerPoint]()
 
 
+# Burndown Chart and Completed Task
+
+[View Burndown Chart for sprint 1]()
+
+
 # Retrospective
+
    [Watch Deliverable 0 Retrospective](https://youtu.be/V9uOJeQLhdY) | [Download Deliverable 0 Retrospective](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/video2452888752%20(1).mp4)
 
  [Watch Deliverable 1 Retrospective]() | [Download Deliverable 1 Retrospective]()
@@ -160,3 +168,23 @@ The technologies we used to build our system include a robust mix of modern lang
 [Persona 2](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Persona_2.png)
 
 [Persona 3](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Persona_3.png)
+
+# User Stories
+
+**Sprint 1**
+
+[View User stories spreadsheet as PDF]() | [Download User stories and acceptance criteria spreadsheet as Excel Workbook]()
+
+---
+
+# Acceptance Criteria
+**Sprint 1**
+
+[View Acceptance Criteria spreadsheet as PDF]() | [Download acceptance criteria spreadsheet as Excel Workbook]()
+
+---
+
+# Test Cases
+**Sprint 1**
+
+[View Test cases spreadsheet as PDF]() | [Download Test cases spreadsheet as Excel Workbook]()
