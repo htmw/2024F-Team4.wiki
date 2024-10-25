@@ -153,7 +153,7 @@ The technologies we used to build our system include a robust mix of modern lang
 
    [Watch Deliverable 0 Retrospective](https://youtu.be/V9uOJeQLhdY) | [Download Deliverable 0 Retrospective](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/video2452888752%20(1).mp4)
 
- [Watch Deliverable 1 Retrospective](https://www.youtube.com/watch?v=0LENcaNrFDA) | [Download Deliverable 1 Retrospective]()
+ [Watch Deliverable 1 Retrospective](https://www.youtube.com/watch?v=0LENcaNrFDA) | [Download Deliverable 1 Retrospective](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Restrospective_sprint1.mp4)
 
 # Team Working Agreement
   [Team Working Agreement as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Team%20Agreement%20for%20Capstone%20Project%20Sprint%200.pdf) | [Download Team Working Agreement as Word Document](https://github.com/htmw/2024F-Team4/blob/main/Docs/Team%20Agreement%20for%20Capstone%20Project%20Sprint%200.docx)
