@@ -169,18 +169,12 @@ The technologies we used to build our system include a robust mix of modern lang
 
 [Persona 3](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Persona_3.png)
 
-# User Stories
-
-**Sprint 1**
-
-[View User stories spreadsheet as PDF]() | [Download User stories and acceptance criteria spreadsheet as Excel Workbook]()
-
 ---
 
 # Acceptance Criteria
 **Sprint 1**
 
-[View Acceptance Criteria spreadsheet as PDF]() | [Download acceptance criteria spreadsheet as Excel Workbook]()
+[View Acceptance Criteria spreadsheet as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Acceptance%20Criteria.pdf) | [Download acceptance criteria spreadsheet as Excel Workbook]()
 
 ---
 
