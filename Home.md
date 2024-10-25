@@ -146,7 +146,7 @@ The technologies we used to build our system include a robust mix of modern lang
 
 # Burndown Chart and Completed Task
 
-[View Burndown Chart for sprint 1]()
+[View Burndown Chart for sprint 1](https://github.com/user-attachments/assets/ba954616-2bf6-4613-9578-d01751619d6c)
 
 
 # Retrospective
