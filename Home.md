@@ -158,18 +158,6 @@ The technologies we used to build our system include a robust mix of modern lang
 # Team Working Agreement
   [Team Working Agreement as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Team%20Agreement%20for%20Capstone%20Project%20Sprint%200.pdf) | [Download Team Working Agreement as Word Document](https://github.com/htmw/2024F-Team4/blob/main/Docs/Team%20Agreement%20for%20Capstone%20Project%20Sprint%200.docx)
 
-***
-#  Additional Project Artifacts
-
-# Product Personas
-
-[Persona 1](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Persona_1.png)
-
-[Persona 2](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Persona_2.png)
-
-[Persona 3](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Persona_3.png)
-
----
 
 # Acceptance Criteria
 **Sprint 1**
@@ -182,3 +170,16 @@ The technologies we used to build our system include a robust mix of modern lang
 **Sprint 1**
 
 [View Test cases spreadsheet as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Sprint_1_Testcases.pdf) | [Download Test cases spreadsheet as Excel Workbook](https://github.com/htmw/2024F-Team4/blob/main/Docs/Sprint1_Testcases.xlsx)
+
+***
+#  Additional Project Artifacts
+
+# Product Personas
+
+[Persona 1](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Persona_1.png)
+
+[Persona 2](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Persona_2.png)
+
+[Persona 3](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Persona_3.png)
+
+
