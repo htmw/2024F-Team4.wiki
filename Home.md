@@ -181,4 +181,4 @@ The technologies we used to build our system include a robust mix of modern lang
 # Test Cases
 **Sprint 1**
 
-[View Test cases spreadsheet as PDF]() | [Download Test cases spreadsheet as Excel Workbook]()
+[View Test cases spreadsheet as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Sprint_1_Testcases.pdf) | [Download Test cases spreadsheet as Excel Workbook](https://github.com/htmw/2024F-Team4/blob/main/Docs/Sprint1_Testcases.xlsx)
