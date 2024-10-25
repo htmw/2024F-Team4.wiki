@@ -174,7 +174,7 @@ The technologies we used to build our system include a robust mix of modern lang
 # Acceptance Criteria
 **Sprint 1**
 
-[View Acceptance Criteria spreadsheet as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Acceptance%20Criteria.pdf) | [Download acceptance criteria spreadsheet as Excel Workbook]()
+[View Acceptance Criteria spreadsheet as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Acceptance%20Criteria.pdf) | [Download acceptance criteria spreadsheet as Excel Workbook](https://github.com/htmw/2024F-Team4/blob/main/Docs/Acceptance%20Criteria_Excelworkbook_Sprint1.xlsx)
 
 ---
 
