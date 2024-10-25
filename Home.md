@@ -137,7 +137,7 @@ The technologies we used to build our system include a robust mix of modern lang
   [1b. Download Deliverable 0 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Team4/blob/main/Docs/Computer%20Science%20Capstone%20Project%20_Team_Mission_Possible.pptx)
 
 ##  Sprint 1
-[Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=r23HkLnknzs&ab_channel=vinodkumar) | [Download Deliverable 0 Presentation Video]()
+[Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=r23HkLnknzs&ab_channel=vinodkumar) | [Download Deliverable 0 Presentation Video](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Mission%20Possible%20sprint1.mp4)
     
  [1a. View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/TEAM_MISSION_POSSIBLE_Deliverable-1_THEFT_ALERT.pdf)
  
