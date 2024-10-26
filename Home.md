@@ -143,7 +143,7 @@ The technologies we used to build our system include a robust mix of modern lang
  
   [1b. Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Team4/blob/main/Docs/TEAM_MISSION_POSSIBLE_Deliverable-1_THEFT_ALERT.pptx)
 
-[1c. Watch sprint-1 Live Application Demo ]() | [Download sprint 1 live demo Video](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Project_live_demo.mp4)
+[1c. Watch sprint-1 Live Application Demo ](https://www.youtube.com/watch?v=xd3LUqcNFMk&ab_channel=vinodkumar) | [Download sprint 1 live demo Video](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Project_live_demo.mp4)
 
 
 # Burndown Chart and Completed Task
