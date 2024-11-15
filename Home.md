@@ -145,17 +145,31 @@ The technologies we used to build our system include a robust mix of modern lang
 
 [1c. Watch sprint-1 Live Application Demo ](https://www.youtube.com/watch?v=xd3LUqcNFMk&ab_channel=vinodkumar) | [Download sprint 1 live demo Video](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Project_live_demo.mp4)
 
+##  Sprint 2
+[Watch Deliverable 2 Presentation Video]() | [Download Deliverable 2 Presentation Video]()
+    
+ [1a. View Deliverable 2 Presentation Slides as PDF]()
+ 
+ [1b. Download Deliverable 2 Presentation Slides as PowerPoint]()
+
+ [1c. Watch sprint-2 Live Application Demo ]() | [Download sprint 2 live demo Video]()
+
+
 
 # Burndown Chart and Completed Task
 
 [View Burndown Chart for sprint 1](https://github.com/user-attachments/assets/ba954616-2bf6-4613-9578-d01751619d6c)
 
+[View Burndown Chart for sprint 2]()
+
 
 # Retrospective
 
-   [Watch Deliverable 0 Retrospective](https://youtu.be/V9uOJeQLhdY) | [Download Deliverable 0 Retrospective](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/video2452888752%20(1).mp4)
+   [Watch Sprint 0 Retrospective](https://youtu.be/V9uOJeQLhdY) | [Download Deliverable 0 Retrospective](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/video2452888752%20(1).mp4)
 
- [Watch Deliverable 1 Retrospective](https://www.youtube.com/watch?v=0LENcaNrFDA) | [Download Deliverable 1 Retrospective](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Restrospective_sprint1.mp4)
+ [Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=0LENcaNrFDA) | [Download Deliverable 1 Retrospective](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Restrospective_sprint1.mp4)
+
+[Watch Sprint 2 Retrospective]() | [Download Deliverable 1 Retrospective]()
 
 # Team Working Agreement
   [Team Working Agreement as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Team%20Agreement%20for%20Capstone%20Project%20Sprint%200.pdf) | [Download Team Working Agreement as Word Document](https://github.com/htmw/2024F-Team4/blob/main/Docs/Team%20Agreement%20for%20Capstone%20Project%20Sprint%200.docx)
@@ -166,12 +180,22 @@ The technologies we used to build our system include a robust mix of modern lang
 
 [View Acceptance Criteria spreadsheet as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Acceptance%20Criteria.pdf) | [Download acceptance criteria spreadsheet as Excel Workbook](https://github.com/htmw/2024F-Team4/blob/main/Docs/Acceptance%20Criteria_Excelworkbook_Sprint1.xlsx)
 
+**Sprint 2**
+
+[View Acceptance Criteria spreadsheet as PDF]() | [Download acceptance criteria spreadsheet as Excel Workbook]()
+
 ---
 
 # Test Cases
 **Sprint 1**
 
 [View Test cases spreadsheet as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Sprint_1_Testcases.pdf) | [Download Test cases spreadsheet as Excel Workbook](https://github.com/htmw/2024F-Team4/blob/main/Docs/Sprint1_Testcases.xlsx)
+
+**Sprint 2**
+
+[View Test cases spreadsheet as PDF]() | [Download Test cases spreadsheet as Excel Workbook]()
+
+
 
 ***
 #  Additional Project Artifacts
