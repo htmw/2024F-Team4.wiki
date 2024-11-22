@@ -172,6 +172,15 @@ The technologies we used to build our system include a robust mix of modern lang
 [View Burndown Chart for sprint 2](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Burndownchart_sprint2.png)
 
 
+# Sprint Planning
+
+## Sprint 1
+[Watch Sprint 1 Sprint Planning Video](https://youtu.be/XatwfpPDfvg) | [Click here to download mp4 file](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Sprint_planning_video.mp4)
+
+## Sprint 2
+[Watch Sprint 2 Sprint Planning Video](https://youtu.be/XatwfpPDfvg) | [Click here to download mp4 file](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Sprint_planning_video.mp4)
+
+
 # Retrospective
 
    [Watch Sprint 0 Retrospective](https://youtu.be/V9uOJeQLhdY) | [Download Deliverable 0 Retrospective](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/video2452888752%20(1).mp4)
