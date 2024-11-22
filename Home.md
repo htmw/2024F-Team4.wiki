@@ -169,7 +169,7 @@ The technologies we used to build our system include a robust mix of modern lang
 
 [View Burndown Chart for sprint 1](https://github.com/user-attachments/assets/ba954616-2bf6-4613-9578-d01751619d6c)
 
-[View Burndown Chart for sprint 2]()
+[View Burndown Chart for sprint 2](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Burndownchart_sprint2.png)
 
 
 # Retrospective
@@ -183,14 +183,7 @@ The technologies we used to build our system include a robust mix of modern lang
 # Team Working Agreement
   [Team Working Agreement as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Team%20Agreement%20for%20Capstone%20Project%20Sprint%200.pdf) | [Download Team Working Agreement as Word Document](https://github.com/htmw/2024F-Team4/blob/main/Docs/Team%20Agreement%20for%20Capstone%20Project%20Sprint%200.docx)
 
-## Diagrams
 
-- [Conceptual Architecture Diagram](CONCEPTUAL_ARCHITECTURE_URL)
-- [Sequence Diagram](SEQUENCE_DIAGRAM_URL)
-- [Context Diagram](CONTEXT_DIAGRAM_URL)
-- [ER Diagram](ER_DIAGRAM_URL)
-- [State Diagram](STATE_DIAGRAM_URL)
-- [Class Diagram](CLASS_DIAGRAM_URL)
 
 # Acceptance Criteria
 **Sprint 1**
@@ -199,7 +192,7 @@ The technologies we used to build our system include a robust mix of modern lang
 
 **Sprint 2**
 
-[View Acceptance Criteria spreadsheet as PDF]() | [Download acceptance criteria spreadsheet as Excel Workbook]()
+[View Acceptance Criteria spreadsheet as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Sprint2_Acceptance_criteria.pdf) | [Download acceptance criteria spreadsheet as Excel Workbook](https://github.com/htmw/2024F-Team4/blob/main/Docs/Acceptance%20Criteria_Excelworkbook_Sprint2.xlsx)
 
 ---
 
@@ -210,7 +203,7 @@ The technologies we used to build our system include a robust mix of modern lang
 
 **Sprint 2**
 
-[View Test cases spreadsheet as PDF]() | [Download Test cases spreadsheet as Excel Workbook]()
+[View Test cases spreadsheet as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Sprint2_Testcases.pdf) | [Download Test cases spreadsheet as Excel Workbook](https://github.com/htmw/2024F-Team4/blob/main/Docs/Sprint2_testcases.xlsx)
 
 
 
