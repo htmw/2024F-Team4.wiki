@@ -124,6 +124,15 @@ The technologies we used to build our system include a robust mix of modern lang
 
 ---
 
+# Theft Alert AI Final Application Artifacts 👍
+
+## Application Manuals
+
+### Theft Alert AI Technical Paper
+
+- [View Technical Paper as PDF]()  
+- [Download Technical Paper as Word Document]()
+
 ***
 # CS691 - Fall 2024 Deliverables
 
@@ -146,11 +155,11 @@ The technologies we used to build our system include a robust mix of modern lang
 [1c. Watch sprint-1 Live Application Demo ](https://www.youtube.com/watch?v=xd3LUqcNFMk&ab_channel=vinodkumar) | [Download sprint 1 live demo Video](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Project_live_demo.mp4)
 
 ##  Sprint 2
-[Watch Deliverable 2 Presentation Video]() | [Download Deliverable 2 Presentation Video]()
+[Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=fPRKv-AFqfQ&t=8s) | [Download Deliverable 2 Presentation Video]()
     
- [1a. View Deliverable 2 Presentation Slides as PDF]()
+ [1a. View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/TEAM_MISSION_POSSIBLE_Deliverable-2_THEFT_ALERT.pdf)
  
- [1b. Download Deliverable 2 Presentation Slides as PowerPoint]()
+ [1b. Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Team4/blob/main/Docs/TEAM_MISSION_POSSIBLE_Deliverable-2_THEFT_ALERT.pptx)
 
  [1c. Watch sprint-2 Live Application Demo ]() | [Download sprint 2 live demo Video]()
 
@@ -169,11 +178,19 @@ The technologies we used to build our system include a robust mix of modern lang
 
  [Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=0LENcaNrFDA) | [Download Deliverable 1 Retrospective](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Restrospective_sprint1.mp4)
 
-[Watch Sprint 2 Retrospective]() | [Download Deliverable 1 Retrospective]()
+[Watch Sprint 2 Retrospective](https://www.youtube.com/watch?v=wiLUsSEMTNg&t=3s) | [Download Deliverable 1 Retrospective](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Sprint2%20Restrospective.mp4)
 
 # Team Working Agreement
   [Team Working Agreement as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Team%20Agreement%20for%20Capstone%20Project%20Sprint%200.pdf) | [Download Team Working Agreement as Word Document](https://github.com/htmw/2024F-Team4/blob/main/Docs/Team%20Agreement%20for%20Capstone%20Project%20Sprint%200.docx)
 
+## Diagrams
+
+- [Conceptual Architecture Diagram](CONCEPTUAL_ARCHITECTURE_URL)
+- [Sequence Diagram](SEQUENCE_DIAGRAM_URL)
+- [Context Diagram](CONTEXT_DIAGRAM_URL)
+- [ER Diagram](ER_DIAGRAM_URL)
+- [State Diagram](STATE_DIAGRAM_URL)
+- [Class Diagram](CLASS_DIAGRAM_URL)
 
 # Acceptance Criteria
 **Sprint 1**
