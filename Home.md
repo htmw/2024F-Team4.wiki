@@ -130,8 +130,8 @@ The technologies we used to build our system include a robust mix of modern lang
 
 ### Theft Alert AI Technical Paper
 
-- [View Technical Paper as PDF]()  
-- [Download Technical Paper as Word Document]()
+- [View Technical Paper as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Theft%20Alert%20System%20for%20Supermarkets%20-%20IEEE.pdf)  
+- [Download Technical Paper as Word Document](https://github.com/htmw/2024F-Team4/blob/main/Docs/Theft%20Alert%20System%20for%20Supermarkets%20-%20IEEE.docx)
 
 ***
 # CS691 - Fall 2024 Deliverables
