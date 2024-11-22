@@ -161,7 +161,7 @@ The technologies we used to build our system include a robust mix of modern lang
  
  [1b. Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Team4/blob/main/Docs/TEAM_MISSION_POSSIBLE_Deliverable-2_THEFT_ALERT.pptx)
 
- [1c. Watch sprint-2 Live Application Demo ]() | [Download sprint 2 live demo Video](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Sprint2_live_demo.mp4)
+ [1c. Watch sprint-2 Live Application Demo ](https://youtu.be/TXmmpUv94uo) | [Download sprint 2 live demo Video](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Sprint2_live_demo.mp4)
 
 
 
