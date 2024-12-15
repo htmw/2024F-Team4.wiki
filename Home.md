@@ -163,6 +163,15 @@ The technologies we used to build our system include a robust mix of modern lang
 
  [1c. Watch sprint-2 Live Application Demo ](https://youtu.be/TXmmpUv94uo) | [Download sprint 2 live demo Video](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Sprint2_live_demo.mp4)
 
+##  Sprint 3
+[Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=fPRKv-AFqfQ&t=8s) | [Download Deliverable 3 Presentation Video](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Sprint2_presentation.mp4)
+    
+ [1a. View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/TEAM_MISSION_POSSIBLE_Deliverable-2_THEFT_ALERT.pdf)
+ 
+ [1b. Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Team4/blob/main/Docs/TEAM_MISSION_POSSIBLE_Deliverable-2_THEFT_ALERT.pptx)
+
+ [1c. Watch sprint-3 Live Application Demo ](https://youtu.be/TXmmpUv94uo) | [Download sprint 3 live demo Video](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Sprint2_live_demo.mp4)
+
 
 
 # Burndown Chart and Completed Task
@@ -170,6 +179,8 @@ The technologies we used to build our system include a robust mix of modern lang
 [View Burndown Chart for sprint 1](https://github.com/user-attachments/assets/ba954616-2bf6-4613-9578-d01751619d6c)
 
 [View Burndown Chart for sprint 2](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Burndownchart_sprint2.png)
+
+[View Burndown Chart for sprint 3](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Burndownchart_sprint2.png)
 
 
 # Sprint Planning
@@ -180,6 +191,9 @@ The technologies we used to build our system include a robust mix of modern lang
 ## Sprint 2
 [Watch Sprint 2 Sprint Planning Video](https://youtu.be/XatwfpPDfvg) | [Click here to download mp4 file](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Sprint_planning_video.mp4)
 
+## Sprint 3
+[Watch Sprint 3 Sprint Planning Video]() | [Click here to download mp4 file]()
+
 
 # Retrospective
 
@@ -187,7 +201,9 @@ The technologies we used to build our system include a robust mix of modern lang
 
  [Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=0LENcaNrFDA) | [Download Deliverable 1 Retrospective](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Restrospective_sprint1.mp4)
 
-[Watch Sprint 2 Retrospective](https://www.youtube.com/watch?v=wiLUsSEMTNg&t=3s) | [Download Deliverable 1 Retrospective](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Sprint2%20Restrospective.mp4)
+[Watch Sprint 2 Retrospective](https://www.youtube.com/watch?v=wiLUsSEMTNg&t=3s) | [Download Deliverable 2 Retrospective](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Sprint2%20Restrospective.mp4)
+
+[Watch Sprint 3 Retrospective]() | [Download Deliverable 3 Retrospective]()
 
 # Team Working Agreement
   [Team Working Agreement as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Team%20Agreement%20for%20Capstone%20Project%20Sprint%200.pdf) | [Download Team Working Agreement as Word Document](https://github.com/htmw/2024F-Team4/blob/main/Docs/Team%20Agreement%20for%20Capstone%20Project%20Sprint%200.docx)
@@ -203,6 +219,10 @@ The technologies we used to build our system include a robust mix of modern lang
 
 [View Acceptance Criteria spreadsheet as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Sprint2_Acceptance_criteria.pdf) | [Download acceptance criteria spreadsheet as Excel Workbook](https://github.com/htmw/2024F-Team4/blob/main/Docs/Acceptance%20Criteria_Excelworkbook_Sprint2.xlsx)
 
+**Sprint 3**
+
+[View Acceptance Criteria spreadsheet as PDF]() | [Download acceptance criteria spreadsheet as Excel Workbook]()
+
 ---
 
 # Test Cases
@@ -213,6 +233,10 @@ The technologies we used to build our system include a robust mix of modern lang
 **Sprint 2**
 
 [View Test cases spreadsheet as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Sprint2_Testcases.pdf) | [Download Test cases spreadsheet as Excel Workbook](https://github.com/htmw/2024F-Team4/blob/main/Docs/Sprint2_testcases.xlsx)
+
+**Sprint 3**
+
+[View Test cases spreadsheet as PDF]() | [Download Test cases spreadsheet as Excel Workbook]()
 
 
 
