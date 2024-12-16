@@ -243,7 +243,7 @@ The technologies we used to build our system include a robust mix of modern lang
 
 **Sprint 3**
 
-[View Acceptance Criteria spreadsheet as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Sprint2_Acceptance_criteria.pdf) | [Download acceptance criteria spreadsheet as Excel Workbook](https://github.com/htmw/2024F-Team4/blob/main/Docs/Acceptance%20Criteria_Excelworkbook_Sprint2.xlsx)
+[View Acceptance Criteria spreadsheet as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Acceptance%20Criteria%20sprint3.pdf) | [Download acceptance criteria spreadsheet as Excel Workbook](https://github.com/htmw/2024F-Team4/blob/main/Docs/Acceptance_criateria_sprint3.xlsx)
 
 ---
 
@@ -258,7 +258,7 @@ The technologies we used to build our system include a robust mix of modern lang
 
 **Sprint 3**
 
-[View Test cases spreadsheet as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Sprint2_Testcases.pdf) | [Download Test cases spreadsheet as Excel Workbook](https://github.com/htmw/2024F-Team4/blob/main/Docs/Sprint2_testcases.xlsx)
+[View Test cases spreadsheet as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Test%20cases_sprint3.pdf) | [Download Test cases spreadsheet as Excel Workbook](https://github.com/htmw/2024F-Team4/blob/main/Docs/Theft_alert_Testcases_sprit3.xlsx)
 
 
 
