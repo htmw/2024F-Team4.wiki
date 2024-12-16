@@ -202,7 +202,7 @@ The technologies we used to build our system include a robust mix of modern lang
 
 [View Burndown Chart for sprint 2](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Burndownchart_sprint2.png)
 
-[View Burndown Chart for sprint 3](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Burndownchart_sprint2.png)
+[View Burndown Chart for sprint 3](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Burn_chart_sprint3.png)
 
 
 # Sprint Planning
