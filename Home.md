@@ -231,14 +231,12 @@ The technologies we used to build our system include a robust mix of modern lang
   [Team Working Agreement as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Team%20Agreement%20for%20Capstone%20Project%20Sprint%200.pdf) | [Download Team Working Agreement as Word Document](https://github.com/htmw/2024F-Team4/blob/main/Docs/Team%20Agreement%20for%20Capstone%20Project%20Sprint%200.docx)
 
 ## Diagrams
-### Conceptual Architecture Diagram
-- **[View Conceptual Architecture Diagram](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Conceptual_dia.png)*
 
-### Sequence Diagram
-- **[View Sequence Diagram](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Data_flow_dia.png)*
+[View Conceptual Architecture Diagram](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Conceptual_dia.png)*
 
-### Context Diagram
-- **[View Context Diagram](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Sur.png)*
+[View Sequence Diagram](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Data_flow_dia.png)*
+
+[View Context Diagram](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Sur.png)*
 
 # Acceptance Criteria
 **Sprint 1**
