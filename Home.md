@@ -129,8 +129,8 @@ The technologies we used to build our system include a robust mix of modern lang
 # Final Deliverables
 
 ## Final MVP Video
-- **[Watch Theft Alert MVP Demo Video](#)** *(Embed link to video here)*
-- **[Download Theft Alert MVP Demo Video](#)** *(Add link to downloadable video file)*
+- **[Watch Theft Alert MVP Demo Video](https://youtu.be/VJPBE3CUx6U)*
+- **[Download Theft Alert MVP Demo Video](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/final_mvp_presentation.mp4)*
 
 ---
 
@@ -143,6 +143,10 @@ The technologies we used to build our system include a robust mix of modern lang
 ### User Manual
 - **[View User Manual as PDF]()*
 - **[Download User Manual as Word Document]()*
+
+### Deployment Manual
+- **[View Deployment Manual as PDF](e)*
+- **[Download Deployment Manual as Word Document]()*
 
 
 
@@ -182,13 +186,13 @@ The technologies we used to build our system include a robust mix of modern lang
  [1c. Watch sprint-2 Live Application Demo ](https://youtu.be/TXmmpUv94uo) | [Download sprint 2 live demo Video](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Sprint2_live_demo.mp4)
 
 ##  Sprint 3
-[Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=fPRKv-AFqfQ&t=8s) | [Download Deliverable 3 Presentation Video](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Sprint2_presentation.mp4)
+[Watch Deliverable 3 Presentation Video](https://youtu.be/4egHzB28Jq8) | [Download Deliverable 3 Presentation Video](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Sprint2_presentation.mp4)
     
- [1a. View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/TEAM_MISSION_POSSIBLE_Deliverable-2_THEFT_ALERT.pdf)
+ [1a. View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/TEAM_MISSION_POSSIBLE_Deliverable-3.pdf)
  
- [1b. Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Team4/blob/main/Docs/TEAM_MISSION_POSSIBLE_Deliverable-2_THEFT_ALERT.pptx)
+ [1b. Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Team4/blob/main/Docs/TEAM_MISSION_POSSIBLE_Deliverable-3.pptx)
 
- [1c. Watch sprint-3 Live Application Demo ](https://youtu.be/TXmmpUv94uo) | [Download sprint 3 live demo Video](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Sprint2_live_demo.mp4)
+ [1c. Watch sprint-3 Live Application Demo ](https://youtu.be/VJPBE3CUx6U) | [[Download sprint 3 live demo Video](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Sprint2_live_demo.mp4](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/final_mvp_presentation.mp4))
 
 
 
@@ -210,7 +214,7 @@ The technologies we used to build our system include a robust mix of modern lang
 [Watch Sprint 2 Sprint Planning Video](https://youtu.be/XatwfpPDfvg) | [Click here to download mp4 file](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Sprint_planning_video.mp4)
 
 ## Sprint 3
-[Watch Sprint 3 Sprint Planning Video]() | [Click here to download mp4 file]()
+[Watch Sprint 3 Sprint Planning Video](https://youtu.be/XatwfpPDfvg) | [Click here to download mp4 file](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Sprint_planning_video.mp4)
 
 
 # Retrospective
@@ -221,7 +225,7 @@ The technologies we used to build our system include a robust mix of modern lang
 
 [Watch Sprint 2 Retrospective](https://www.youtube.com/watch?v=wiLUsSEMTNg&t=3s) | [Download Deliverable 2 Retrospective](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Sprint2%20Restrospective.mp4)
 
-[Watch Sprint 3 Retrospective]() | [Download Deliverable 3 Retrospective]()
+[Watch Sprint 3 Retrospective](https://www.youtube.com/watch?v=wiLUsSEMTNg&t=3s) | [Download Deliverable 3 Retrospective](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Sprint2%20Restrospective.mp4)
 
 # Team Working Agreement
   [Team Working Agreement as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Team%20Agreement%20for%20Capstone%20Project%20Sprint%200.pdf) | [Download Team Working Agreement as Word Document](https://github.com/htmw/2024F-Team4/blob/main/Docs/Team%20Agreement%20for%20Capstone%20Project%20Sprint%200.docx)
