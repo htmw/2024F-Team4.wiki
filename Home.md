@@ -214,7 +214,7 @@ The technologies we used to build our system include a robust mix of modern lang
 [Watch Sprint 2 Sprint Planning Video](https://youtu.be/XatwfpPDfvg) | [Click here to download mp4 file](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Sprint_planning_video.mp4)
 
 ## Sprint 3
-[Watch Sprint 3 Sprint Planning Video](https://youtu.be/XatwfpPDfvg) | [Click here to download mp4 file](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Sprint_planning_video.mp4)
+[Watch Sprint 3 Sprint Planning Video](https://youtu.be/45kCWj4i3Ls) | [Click here to download mp4 file](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Sprint_planning_video.mp4)
 
 
 # Retrospective
