@@ -126,7 +126,25 @@ The technologies we used to build our system include a robust mix of modern lang
 
 # Theft Alert AI Final Application Artifacts 👍
 
+# Final Deliverables
+
+## Final MVP Video
+- **[Watch Theft Alert MVP Demo Video](#)** *(Embed link to video here)*
+- **[Download Theft Alert MVP Demo Video](#)** *(Add link to downloadable video file)*
+
+---
+
 ## Application Manuals
+
+### Installation Manual
+- **[View Installation Manual as PDF](e)*
+- **[Download Installation Manual as Word Document]()*
+
+### User Manual
+- **[View User Manual as PDF]()*
+- **[Download User Manual as Word Document]()*
+
+
 
 ### Theft Alert AI Technical Paper
 
