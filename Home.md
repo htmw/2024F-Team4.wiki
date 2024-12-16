@@ -137,23 +137,23 @@ The technologies we used to build our system include a robust mix of modern lang
 ## Application Manuals
 
 ### Installation Manual
-- **[View Installation Manual as PDF](e)*
-- **[Download Installation Manual as Word Document]()*
+- **[View Installation Manual as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/DEPLOYMENT%20MANUAL.pdf)*
+- **[Download Installation Manual as Word Document](https://github.com/htmw/2024F-Team4/blob/main/Docs/INSTALLATION%20MANUAL.docx)*
 
 ### User Manual
-- **[View User Manual as PDF]()*
-- **[Download User Manual as Word Document]()*
+- **[View User Manual as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/USER%20MANUAL.pdf)*
+- **[Download User Manual as Word Document](https://github.com/htmw/2024F-Team4/blob/main/Docs/USER%20MANUAL.docx)*
 
 ### Deployment Manual
-- **[View Deployment Manual as PDF](e)*
-- **[Download Deployment Manual as Word Document]()*
+- **[View Deployment Manual as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/DEPLOYMENT%20MANUAL.pdf)*
+- **[Download Deployment Manual as Word Document](https://github.com/htmw/2024F-Team4/blob/main/Docs/DEPLOYMENT%20MANUAL.docx)*
 
 
 
 ### Theft Alert AI Technical Paper
 
-- [View Technical Paper as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Theft%20Alert%20System%20for%20Supermarkets%20-%20IEEE.pdf)  
-- [Download Technical Paper as Word Document](https://github.com/htmw/2024F-Team4/blob/main/Docs/Theft%20Alert%20System%20for%20Supermarkets%20-%20IEEE.docx)
+- [View Technical Paper as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Final_Theft%20Alert%20System%20for%20Supermarkets%20-%20IEEE.pdf)  
+- [Download Technical Paper as Word Document](https://github.com/htmw/2024F-Team4/blob/main/Docs/Final_Theft%20Alert%20System%20for%20Supermarkets%20-%20IEEE.docx)
 
 ***
 # CS691 - Fall 2024 Deliverables
