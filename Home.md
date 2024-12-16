@@ -232,11 +232,11 @@ The technologies we used to build our system include a robust mix of modern lang
 
 ## Diagrams
 
-[View Conceptual Architecture Diagram](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Conceptual_dia.png)*
+[View Conceptual Architecture Diagram](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Conceptual_dia.png)
 
-[View Sequence Diagram](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Data_flow_dia.png)*
+[View Sequence Diagram](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Data_flow_dia.png)
 
-[View Context Diagram](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Sur.png)*
+[View Context Diagram](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Sur.png)
 
 # Acceptance Criteria
 **Sprint 1**
