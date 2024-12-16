@@ -225,7 +225,7 @@ The technologies we used to build our system include a robust mix of modern lang
 
 [Watch Sprint 2 Retrospective](https://www.youtube.com/watch?v=wiLUsSEMTNg&t=3s) | [Download Deliverable 2 Retrospective](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Sprint2%20Restrospective.mp4)
 
-[Watch Sprint 3 Retrospective](https://www.youtube.com/watch?v=wiLUsSEMTNg&t=3s) | [Download Deliverable 3 Retrospective](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Sprint2%20Restrospective.mp4)
+[Watch Sprint 3 Retrospective](https://youtu.be/6IdEVz4s7E0) | [Download Deliverable 3 Retrospective](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Sprint2%20Restrospective.mp4)
 
 # Team Working Agreement
   [Team Working Agreement as PDF](https://github.com/htmw/2024F-Team4/blob/main/Docs/Team%20Agreement%20for%20Capstone%20Project%20Sprint%200.pdf) | [Download Team Working Agreement as Word Document](https://github.com/htmw/2024F-Team4/blob/main/Docs/Team%20Agreement%20for%20Capstone%20Project%20Sprint%200.docx)
