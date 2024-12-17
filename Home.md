@@ -198,7 +198,7 @@ The technologies we used to build our system include a robust mix of modern lang
 
 # Burndown Chart and Completed Task
 
-[View Burndown Chart for sprint 1](https://github.com/user-attachments/assets/ba954616-2bf6-4613-9578-d01751619d6c)
+[View Burndown Chart for sprint 1](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Burndownchart_sprint1.png)
 
 [View Burndown Chart for sprint 2](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Images/Burndownchart_sprint2.png)
 
