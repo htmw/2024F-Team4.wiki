@@ -192,7 +192,7 @@ The technologies we used to build our system include a robust mix of modern lang
  
  [1b. Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Team4/blob/main/Docs/TEAM_MISSION_POSSIBLE_Deliverable-3.pptx)
 
- [1c. Watch sprint-3 Live Application Demo ](https://youtu.be/VJPBE3CUx6U) | [[Download sprint 3 live demo Video](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/Sprint2_live_demo.mp4](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/final_mvp_presentation.mp4))
+ [1c. Watch sprint-3 Live Application Demo ](https://youtu.be/VJPBE3CUx6U) | [[Download sprint 3 live demo Video](https://github.com/htmw/2024F-Team4/blob/main/Wiki_Videos/final_mvp_presentation.mp4)
 
 
 
